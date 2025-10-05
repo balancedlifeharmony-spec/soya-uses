@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soya Bean Uses</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            transition: direction 0.3s ease;
+        }
+
+        body.rtl {
+            direction: rtl;
+            font-family: 'Arial', sans-serif;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2e7d32 0%, #66bb6a 100%);
+            color: white;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .lang-toggle {
+            background: white;
+            color: #2e7d32;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .lang-toggle:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .intro {
+            background: #f5f5f5;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .intro p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #555;
+        }
+
+        .uses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 3rem 0;
+        }
+
+        .use-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .use-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .use-card h3 {
+            color: #2e7d32;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .icon {
+            font-size: 2rem;
+        }
+
+        .use-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .use-card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        body.rtl .use-card li {
+            padding-left: 0;
+            padding-right: 1.5rem;
+        }
+
+        .use-card li:before {
+            content: "✓";
+            color: #66bb6a;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        body.rtl .use-card li:before {
+            left: auto;
+            right: 0;
+        }
+
+        .benefits {
+            background: linear-gradient(135deg, #66bb6a 0%, #2e7d32 100%);
+            color: white;
+            padding: 3rem 0;
+            margin-top: 2rem;
+        }
+
+        .benefits h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .benefit-item {
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .benefit-item h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        section h2 {
+            color: #2e7d32;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div>
+                    <h1 class="lang-content" data-en="The Versatile Soya Bean" data-ar="فول الصويا المتعدد الاستخدامات">The Versatile Soya Bean</h1>
+                    <p class="subtitle lang-content" data-en="Exploring the Many Uses of Nature's Superfood" data-ar="استكشاف الاستخدامات العديدة لغذاء الطبيعة الفائق">Exploring the Many Uses of Nature's Superfood</p>
+                </div>
+                <button class="lang-toggle" onclick="toggleLanguage()">العربية</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro">
+        <div class="container">
+            <p class="lang-content" 
+               data-en="Soya beans are one of the most versatile and nutritious crops in the world. Rich in protein, vitamins, and minerals, they play a crucial role in food security, agriculture, and industry globally." 
+               data-ar="فول الصويا من أكثر المحاصيل تنوعاً وقيمة غذائية في العالم. غني بالبروتين والفيتامينات والمعادن، ويلعب دوراً حاسماً في الأمن الغذائي والزراعة والصناعة على مستوى العالم.">
+                Soya beans are one of the most versatile and nutritious crops in the world. Rich in protein, vitamins, and minerals, they play a crucial role in food security, agriculture, and industry globally.
+            </p>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="lang-content" data-en="Primary Uses of Soya Beans" data-ar="الاستخدامات الأساسية لفول الصويا">Primary Uses of Soya Beans</h2>
+        <div class="uses-grid">
+            <div class="use-card">
+                <h3><span class="icon">🍽️</span><span class="lang-content" data-en="Food Products" data-ar="المنتجات الغذائية">Food Products</span></h3>
+                <ul>
+                    <li class="lang-content" data-en="Tofu and tempeh" data-ar="التوفو والتمبيه">Tofu and tempeh</li>
+                    <li class="lang-content" data-en="Soy milk and yogurt" data-ar="حليب الصويا والزبادي">Soy milk and yogurt</li>
+                    <li class="lang-content" data-en="Soy sauce and miso" data-ar="صلصة الصويا والميسو">Soy sauce and miso</li>
+                    <li class="lang-content" data-en="Meat alternatives" data-ar="بدائل اللحوم">Meat alternatives</li>
+                    <li class="lang-content" data-en="Edamame (fresh beans)" data-ar="إداماميه (الفول الطازج)">Edamame (fresh beans)</li>
+                    <li class="lang-content" data-en="Protein bars and supplements" data-ar="ألواح البروتين والمكملات">Protein bars and supplements</li>
+                </ul>
+            </div>
+
+            <div class="use-card">
+                <h3><span class="icon">🛢️</span><span class="lang-content" data-en="Soybean Oil" data-ar="زيت فول الصويا">Soybean Oil</span></h3>
+                <ul>
+                    <li class="lang-content" data-en="Cooking and frying oil" data-ar="زيت الطبخ والقلي">Cooking and frying oil</li>
+                    <li class="lang-content" data-en="Salad dressings" data-ar="تتبيلات السلطة">Salad dressings</li>
+                    <li class="lang-content" data-en="Margarine production" data-ar="إنتاج المارجرين">Margarine production</li>
+                    <li class="lang-content" data-en="Mayonnaise base" data-ar="قاعدة المايونيز">Mayonnaise base</li>
+                    <li class="lang-content" data-en="Shortening for baking" data-ar="سمن الخبز">Shortening for baking</li>
+                    <li class="lang-content" data-en="Biodiesel fuel" data-ar="وقود الديزل الحيوي">Biodiesel fuel</li>
+                </ul>
+            </div>
+
+            <div class="use-card">
+                <h3><span class="icon">🐄</span><span class="lang-content" data-en="Animal Feed" data-ar="علف الحيوانات">Animal Feed</span></h3>
+                <ul>
+                    <li class="lang-content" data-en="Soybean meal for livestock" data-ar="وجبة فول الصويا للماشية">Soybean meal for livestock</li>
+                    <li class="lang-content" data-en="Poultry feed supplement" data-ar="مكمل علف الدواجن">Poultry feed supplement</li>
+                    <li class="lang-content" data-en="Aquaculture nutrition" data-ar="تغذية الاستزراع المائي">Aquaculture nutrition</li>
+                    <li class="lang-content" data-en="Pet food ingredient" data-ar="مكون غذاء الحيوانات الأليفة">Pet food ingredient</li>
+                    <li class="lang-content" data-en="Dairy cattle protein source" data-ar="مصدر بروتين أبقار الحليب">Dairy cattle protein source</li>
+                    <li class="lang-content" data-en="Swine feed formulations" data-ar="تركيبات علف الخنازير">Swine feed formulations</li>
+                </ul>
+            </div>
+
+            <div class="use-card">
+                <h3><span class="icon">🏭</span><span class="lang-content" data-en="Industrial Applications" data-ar="التطبيقات الصناعية">Industrial Applications</span></h3>
+                <ul>
+                    <li class="lang-content" data-en="Printing ink production" data-ar="إنتاج حبر الطباعة">Printing ink production</li>
+                    <li class="lang-content" data-en="Paint and coating materials" data-ar="مواد الطلاء والتغطية">Paint and coating materials</li>
+                    <li class="lang-content" data-en="Adhesives and sealants" data-ar="المواد اللاصقة والمانعة للتسرب">Adhesives and sealants</li>
+                    <li class="lang-content" data-en="Plastics and polymers" data-ar="البلاستيك والبوليمرات">Plastics and polymers</li>
+                    <li class="lang-content" data-en="Lubricants and greases" data-ar="مواد التشحيم والشحوم">Lubricants and greases</li>
+                    <li class="lang-content" data-en="Foam production" data-ar="إنتاج الرغوة">Foam production</li>
+                </ul>
+            </div>
+
+            <div class="use-card">
+                <h3><span class="icon">💄</span><span class="lang-content" data-en="Personal Care" data-ar="العناية الشخصية">Personal Care</span></h3>
+                <ul>
+                    <li class="lang-content" data-en="Skincare products" data-ar="منتجات العناية بالبشرة">Skincare products</li>
+                    <li class="lang-content" data-en="Hair care formulations" data-ar="تركيبات العناية بالشعر">Hair care formulations</li>
+                    <li class="lang-content" data-en="Soaps and cleansers" data-ar="الصابون والمنظفات">Soaps and cleansers</li>
+                    <li class="lang-content" data-en="Cosmetic ingredients" data-ar="مكونات مستحضرات التجميل">Cosmetic ingredients</li>
+                    <li class="lang-content" data-en="Anti-aging creams" data-ar="كريمات مكافحة الشيخوخة">Anti-aging creams</li>
+                    <li class="lang-content" data-en="Moisturizers" data-ar="المرطبات">Moisturizers</li>
+                </ul>
+            </div>
+
+            <div class="use-card">
+                <h3><span class="icon">💊</span><span class="lang-content" data-en="Health & Medicine" data-ar="الصحة والطب">Health & Medicine</span></h3>
+                <ul>
+                    <li class="lang-content" data-en="Dietary supplements" data-ar="المكملات الغذائية">Dietary supplements</li>
+                    <li class="lang-content" data-en="Lecithin production" data-ar="إنتاج الليسيثين">Lecithin production</li>
+                    <li class="lang-content" data-en="Isoflavone extracts" data-ar="مستخلصات الإيسوفلافون">Isoflavone extracts</li>
+                    <li class="lang-content" data-en="Pharmaceutical ingredients" data-ar="المكونات الصيدلانية">Pharmaceutical ingredients</li>
+                    <li class="lang-content" data-en="Cholesterol management" data-ar="إدارة الكوليسترول">Cholesterol management</li>
+                    <li class="lang-content" data-en="Protein powder supplements" data-ar="مكملات مسحوق البروتين">Protein powder supplements</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="container">
+            <h2 class="lang-content" data-en="Why Soya Beans Matter" data-ar="لماذا فول الصويا مهم">Why Soya Beans Matter</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="icon">🌱</div>
+                    <h4 class="lang-content" data-en="Sustainable Crop" data-ar="محصول مستدام">Sustainable Crop</h4>
+                    <p class="lang-content" data-en="Fixes nitrogen in soil naturally" data-ar="يثبت النيتروجين في التربة بشكل طبيعي">Fixes nitrogen in soil naturally</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="icon">💪</div>
+                    <h4 class="lang-content" data-en="High Protein" data-ar="بروتين عالي">High Protein</h4>
+                    <p class="lang-content" data-en="Complete plant-based protein source" data-ar="مصدر بروتين نباتي كامل">Complete plant-based protein source</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="icon">🌍</div>
+                    <h4 class="lang-content" data-en="Global Impact" data-ar="تأثير عالمي">Global Impact</h4>
+                    <p class="lang-content" data-en="Feeds billions worldwide" data-ar="يطعم مليارات البشر في جميع أنحاء العالم">Feeds billions worldwide</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="icon">🔬</div>
+                    <h4 class="lang-content" data-en="Versatile" data-ar="متعدد الاستخدامات">Versatile</h4>
+                    <p class="lang-content" data-en="Thousands of applications" data-ar="آلاف التطبيقات">Thousands of applications</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="lang-content" data-en="© 2025 Soya Bean Information Center. Promoting sustainable agriculture and nutrition." data-ar="© 2025 مركز معلومات فول الصويا. تعزيز الزراعة المستدامة والتغذية.">© 2025 Soya Bean Information Center. Promoting sustainable agriculture and nutrition.</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'en';
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'ar' : 'en';
+            const body = document.body;
+            const button = document.querySelector('.lang-toggle');
+            
+            if (currentLang === 'ar') {
+                body.classList.add('rtl');
+                button.textContent = 'English';
+            } else {
+                body.classList.remove('rtl');
+                button.textContent = 'العربية';
+            }
+
+            // Update all content
+            const elements = document.querySelectorAll('.lang-content');
+            elements.forEach(element => {
+                const text = element.getAttribute(`data-${currentLang}`);
+                if (text) {
+                    element.textContent = text;
+                }
+            });
+        }
+    </script>
+</body>
+</html>
